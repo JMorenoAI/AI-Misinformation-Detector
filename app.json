@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "BS Meter",
+    "slug": "misinformation-detector",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "bsmeter",
+    "userInterfaceStyle": "automatic",
+    "splash": { "image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#0f172a" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.bsmeter.app" },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#0f172a" }, "package": "com.bsmeter.app" },
+    "plugins": ["expo-router"]
+  }
+}
